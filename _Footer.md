@@ -1,0 +1,1 @@
+Reference Documentation Optimizing 5.0 to 6.0 LDAP upgrade, found at http://wiki.zimbra.com/wiki/Optimizing_5.0_to_6.0_LDAP_upgrade UNIX and Windows Accounts in Zimbra LDAP and Zimbra Admin UI 6.0, found at http://wiki.zimbra.com/wiki/UNIX_and_Windows_Accounts_in_Zimbra_LDAP_and_Zimbra_Admin_UI_6.0
