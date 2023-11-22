@@ -1,5 +1,8 @@
 # ZCS to ZCS rsync Migration
 
+
+![](https://wiki.zimbra.com/images/thumb/8/8d/Zimbra-coldbackup-001.png/800px-Zimbra-coldbackup-001.png)
+
 Using rsync to migrate from an old ZCS mailstore to a new ZCS mailstore can be required for multiple reasons:
 
 1. Migrating from a 32-bit server to a 64-bit server
